@@ -1,0 +1,48 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "frightsdelight:wither_berry"
+  },
+  "categories": [
+    "soul_sand"
+  ],
+  "growthTicks": 1200,
+  "lightLevel": 14,
+  "display": {
+    "type": "botanypots:transitional",
+    "phases": [
+      {
+        "block": "frightsdelight:wither_berry_bush",
+        "properties": {
+          "age": 0
+        }
+      },
+      {
+        "block": "frightsdelight:wither_berry_bush",
+        "properties": {
+          "age": 1
+        }
+      },
+      {
+        "block": "frightsdelight:wither_berry_bush",
+        "properties": {
+          "age": 2
+        }
+      }
+    ]
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "frightsdelight:wither_berry"
+      }
+    },
+    {
+      "chance": 0.05,
+      "output": {
+        "item": "frightsdelight:wither_berry"
+      }
+    }
+  ]
+}
